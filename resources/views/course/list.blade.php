@@ -1,17 +1,11 @@
 <x-layouts.app title="Courses">
     <h1>Courses</h1>
     <a href="{{ route('courses.create') }}" class="btn">Create Course</a>
-
     <table>
         <thead>
             <tr>
-                <th>ID</th>
-                <th>Name</th>
-                <th>Duration</th>
-                <th>Fee</th>
-                <th>Difficulty</th>
-                <th>Active</th>
-                <th>Actions</th>
+                <th>ID</th><th>Name</th><th>Duration</th><th>Fee</th>
+                <th>Difficulty</th><th>Active</th><th>Actions</th>
             </tr>
         </thead>
         <tbody>
@@ -30,9 +24,7 @@
                     </td>
                 </tr>
             @empty
-                <tr>
-                    <td colspan="7">No courses found.</td>
-                </tr>
+                <tr><td colspan="7">No courses found.</td></tr>
             @endforelse
         </tbody>
     </table>
